@@ -1,0 +1,6 @@
+{
+  "name": "SAMPADA - National Public Infrastructure Management",
+  "description": "National Public Infrastructure Management and Dynamic Asset Allocation Platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
